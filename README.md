@@ -1,5 +1,4 @@
 # Netflix Data Analysis
-
 ## Project Overview
 
 This project performs Exploratory Data Analysis (EDA) on Netflix's content dataset using Python.
@@ -13,7 +12,7 @@ The objective is to discover trends in Netflix content including:
 - Ratings Analysis
 - Director Analysis
 
-## Dataset
+# Dataset
 
 Netflix Titles Dataset
 
@@ -32,7 +31,7 @@ Dataset contains information about:
 - Duration
 - Genre
 
-## Technologies Used
+# Technologies Used
 
 - Python
 - Pandas
@@ -41,7 +40,7 @@ Dataset contains information about:
 - Seaborn
 - Google Colab
 
-## Data Cleaning
+# Data Cleaning
 
 The following preprocessing steps were performed:
 
@@ -51,33 +50,33 @@ The following preprocessing steps were performed:
 - Feature extraction
 - Text standardization
 
-## Analysis Performed
+# Analysis Performed
 
-### 1. Movies vs TV Shows
+## 1. Movies vs TV Shows
 
 Analyzed content distribution.
 
-### 2. Content Growth
+## 2. Content Growth
 
 Studied content additions over years.
 
-### 3. Country Analysis
+## 3. Country Analysis
 
 Identified top content-producing countries.
 
-### 4. Ratings Analysis
+## 4. Ratings Analysis
 
 Explored content maturity ratings.
 
-### 5. Genre Analysis
+## 5. Genre Analysis
 
 Identified most common genres.
 
-### 6. Director Analysis
+## 6. Director Analysis
 
 Found directors with highest content count.
 
-## Key Insights
+# Key Insights
 
 - Movies dominate Netflix content.
 - Content growth increased rapidly after 2015.
@@ -85,7 +84,7 @@ Found directors with highest content count.
 - TV-MA is the most common rating.
 - International Movies are among the most popular genres.
 
-## Project Structure
+#Project Structure
 
 text
 Netflix-Data-Analysis/
